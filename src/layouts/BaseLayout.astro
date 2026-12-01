@@ -2,6 +2,7 @@
 import { Font } from "astro:assets";
 import BaseHead from "#src/components/BaseHead.astro";
 import type { ComponentProps } from "astro/types";
+import "#src/styles/global.css";
 
 type Props = ComponentProps<typeof BaseHead>;
 ---
@@ -21,11 +22,3 @@ type Props = ComponentProps<typeof BaseHead>;
     <slot />
   </body>
 </html>
-
-<style is:global>
-  @import "tailwindcss";
-
-  :root {
-    color-scheme: dark light;
-  }
-</style>
