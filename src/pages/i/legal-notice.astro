@@ -1,7 +1,6 @@
 ---
 import { LEGAL_DATA, PLATFORM_NAME } from "astro:env/client";
 import Link from "#src/components/Link.astro";
-import Strong from "#src/components/Strong.astro";
 import ArticleLayout from "#src/layouts/ArticleLayout.astro";
 
 const TITLE = "Legal Notice";
@@ -18,8 +17,7 @@ const TITLE = "Legal Notice";
 
   <h2 class="text-2xl text-zinc-300">General conditions of use</h2>
   <p class="mbs-3 text-zinc-400">
-    This Legal Notice governs the access and use of <Strong>{PLATFORM_NAME}</Strong>. By using the platform, you acquire the status of
-    "User" and accept the{" "}
+    This Legal Notice governs the access and use of {PLATFORM_NAME}. By using the platform, you acquire the status of "User" and accept the{" "}
     <Link href="/i/terms" rel="terms-of-service">
       terms of service
     </Link>{" "}
@@ -37,8 +35,8 @@ const TITLE = "Legal Notice";
 
   <h2 class="mbs-6 text-2xl text-zinc-300">Limitation of liability</h2>
   <p class="my-3 text-zinc-400">
-    <Strong>{PLATFORM_NAME}</Strong> acts only as a hosting and linking service. The user agrees to use the platform in accordance with the
-    Law and these terms. Users are solely responsible for the content they publish on their profiles.
+    {PLATFORM_NAME} acts only as a hosting and linking service. The user agrees to use the platform in accordance with the Law and these
+    terms. Users are solely responsible for the content they publish on their profiles.
   </p>
 
   <div class="rounded-lg border-rose-500 bg-rose-950 p-3 sm:rounded-s-xs sm:border-s-4 sm:px-4">

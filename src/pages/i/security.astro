@@ -1,6 +1,5 @@
 ---
 import { PLATFORM_NAME } from "astro:env/client";
-import { Font } from "astro:assets";
 import emails from "#shared/email.json";
 import socialMedia from "#shared/social.json";
 import Code from "#src/components/Code.astro";
@@ -14,16 +13,16 @@ import ArticleLayout from "#src/layouts/ArticleLayout.astro";
   <h1 class="text-center text-3xl">Security</h1>
 
   <p class="my-6 text-zinc-400">
-    This page outlines the security measures and cryptographic design principles implemented within <Strong>{PLATFORM_NAME}</Strong> to
-    ensure data integrity and user privacy.
+    This page outlines the security measures and cryptographic design principles implemented within {PLATFORM_NAME} to ensure data integrity
+    and user privacy.
   </p>
 
   <section id="auth">
     <h2 class="text-2xl text-zinc-300">Authentication Flow</h2>
     <p class="my-3 text-zinc-400">
-      <Strong>{PLATFORM_NAME}</Strong> employs a <Strong>hybrid stateful/stateless design</Strong> for One-Time Password (OTP) management.
-      By using envelope encryption, the server avoids storing sensitive credentials directly, instead maintaining only opaque random IDs to
-      track session progress.
+      {PLATFORM_NAME} employs a <Strong>hybrid stateful/stateless design</Strong> for One-Time Password (OTP) management. By using envelope
+      encryption, the server avoids storing sensitive credentials directly, instead maintaining only opaque random IDs to track session
+      progress.
     </p>
     <h3 class="text-xl text-zinc-300">The Process:</h3>
     <Ol class="mbs-2">
@@ -65,7 +64,7 @@ import ArticleLayout from "#src/layouts/ArticleLayout.astro";
   <section class="mbs-6" id="payment">
     <h2 class="text-2xl text-zinc-300">Payment Security</h2>
     <p class="my-3 text-zinc-400">
-      <Strong>{PLATFORM_NAME}</Strong> relies on{" "}
+      {PLATFORM_NAME} relies on{" "}
       <Link href="https://polar.sh/" target="_blank" rel="noopener noreferrer">
         Polar
       </Link>{" "}
@@ -84,7 +83,7 @@ import ArticleLayout from "#src/layouts/ArticleLayout.astro";
   <section class="mbs-6" id="vulnerability">
     <h2 class="text-2xl text-zinc-300">Reporting a Vulnerability</h2>
     <p class="my-3 text-zinc-400">
-      If you discover a security vulnerability in <Strong>{PLATFORM_NAME}</Strong>, please report it privately first by sending an email to{" "}
+      If you discover a security vulnerability in {PLATFORM_NAME}, please report it privately first by sending an email to{" "}
       <Link href={`mailto:${emails.contact}`}>{emails.contact}</Link> or by creating a security advisory in one of the{" "}
       <Link href={socialMedia.GitHub || "https://github.com/profilerocks"} target="_blank" rel="noopener noreferrer">
         {PLATFORM_NAME} GitHub repositories

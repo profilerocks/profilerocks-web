@@ -4,7 +4,6 @@ import { PLATFORM_NAME } from "astro:env/client";
 import LinkNext from "#src/components/LinkNext.astro";
 import Links from "#src/components/Links.astro";
 import Social from "#src/components/Social.astro";
-import Strong from "#src/components/Strong.astro";
 import MainLayout from "#src/layouts/MainLayout.astro";
 
 const iconDimension = "1.25em";
@@ -67,9 +66,7 @@ const iconDimension = "1.25em";
   </ul>
   <hgroup class="mbs-10">
     <h2 class="text-center text-2xl text-emerald-400">Social media</h2>
-    <p class="mx-auto mbs-2 max-w-max text-zinc-400">
-      Look for <Strong>{PLATFORM_NAME}</Strong> in other platforms
-    </p>
+    <p class="mx-auto mbs-2 max-w-max text-zinc-400">Look for {PLATFORM_NAME} in other platforms</p>
   </hgroup>
   <Links class="mbs-4 flex justify-center gap-5 text-lg select-none">
     <Social class="social" />
